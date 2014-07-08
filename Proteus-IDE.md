@@ -29,13 +29,8 @@ https://kingargyle.github.io/p2/motodev-android/
 
 ## IDE
 
-The full IDE is available for testing and installation on Windows, Linux, and Mac OSX:
+The full IDE is available for testing and installation on Windows, Linux, and Mac OSX.  The full IDE files are about 200 meg in size, and exceed the GitHub file size limit so they are available from Google Drive.
 
-* Windows 32bit - **Download Link coming shortly**
-* Windows 64bit - **Download Link coming shortly**
+https://drive.google.com/folderview?id=0B6ggpSoYBC_HbWtYdEJ0cjFTUkU&usp=sharing
 
-* Linux 32bit - **Download Link coming shortly**
-* Linux 64bit - **Download Link coming shortly**
-
-* Mac OSX 32bit - **Download Link coming shortly**
-* Mac OSX 64bit - **Download Link coming shortly**
+Both 32bit and 64bit versions are available.   To install, just download and unzip the files.
