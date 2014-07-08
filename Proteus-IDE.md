@@ -21,11 +21,11 @@ The plugins can be installed directly into an existing IDE.
 
 ADT 23 (23.0.2):
 
-https://kingargyle.github.io/p2/android-motodev/adt23
+https://kingargyle.github.io/p2/motodev-android/adt23
 
 ADT 20 or older:
 
-https://kingargyle.github.io/p2/android-motodev/
+https://kingargyle.github.io/p2/motodev-android/
 
 ## IDE
 
