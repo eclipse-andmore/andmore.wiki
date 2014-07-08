@@ -7,7 +7,7 @@ Proteus is a Eclipse (Kepler) based IDE for Android Development.  It leverages t
 * CDT for NDK support.
 * Eclipse Theme Plugin 
 
-The MotoDev Database perspectivie includes the following additional features:
+The MotoDev Database perspective includes the following additional features:
 
 * File Explorer for Emulator/Devices connected via adb.
 * SQL Lite database explorer
@@ -31,11 +31,11 @@ https://kingargyle.github.io/p2/android-motodev/
 
 The full IDE is available for testing and installation on Windows, Linux, and Mac OSX:
 
-* Windows 32bit - https://kingargyle.github.io/p2/android-motodev/adt23/ide/proteus-ide.product-win32.win32.x86.zip
-* Windows 64bit - https://kingargyle.github.io/p2/android-motodev/adt23/ide/proteus-ide.product-win32.win32.x86_64.zip
+* Windows 32bit - **Download Link coming shortly**
+* Windows 64bit - **Download Link coming shortly**
 
-* Linux 32bit - https://kingargyle.github.io/p2/android-motodev/adt23/ide/proteus-ide.product-linux.gtk.x86.zip
-* Linux 64bit - https://kingargyle.github.io/p2/android-motodev/adt23/ide/proteus-ide.product-linux.gtk.x86_64.zip
+* Linux 32bit - **Download Link coming shortly**
+* Linux 64bit - **Download Link coming shortly**
 
-* Mac OSX 32bit - https://kingargyle.github.io/p2/android-motodev/adt23/ide/proteus-ide.product-macosx.cocoa.x86.zip
-* Mac OSX 64bit - https://kingargyle.github.io/p2/android-motodev/adt23/ide/proteus-ide.product-macosx.cocoa.x86_64.zip
+* Mac OSX 32bit - **Download Link coming shortly**
+* Mac OSX 64bit - **Download Link coming shortly**
