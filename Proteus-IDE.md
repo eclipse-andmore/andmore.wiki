@@ -1,11 +1,14 @@
-Proteus is a Eclipse (Kepler) based IDE for Android Development.  It leverages the Eclipse Android Development Tools (currently 23.0.x), and the former MotoDev Studio plugins.  It includes the following additional features:
+Proteus is a Eclipse (Luna) based IDE for Android Development.  It leverages the Eclipse Android Development Tools (currently 23.0.x), and the former MotoDev Studio plugins.  It includes the following additional features:
 
 * Maven M2E
 * Android for Maven connector
 * EGit
-* Mylyn
+* Mylyn with GitHub connector
+* Mylyn Reviews with Gerrit Code Review
 * CDT for NDK support.
-* Eclipse Theme Plugin 
+* Eclipse Theme Plugin
+* Gradle Tooling Plugin 
+ 
 
 The MotoDev Database perspective includes the following additional features:
 
