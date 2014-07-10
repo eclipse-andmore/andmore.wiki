@@ -9,6 +9,27 @@ Proteus is a Eclipse (Kepler) based IDE for Android Development.  It leverages t
 * Eclipse Theme Plugin
 * Gradle Tooling Plugin 
  
+The Proteus perspective contains the following:
+* Android Code Snippets for common patterns
+* Device File Explorer for any ADB connected device.
+   * Navigate around the devices file system.
+   * Push new files to the device
+   * Pull files from the device
+* Android Device view includes remote devices, virtual devices, and usb connected devices/handsets.
+  * Ability to install/remove apks
+  * Ability to perform MAT memory analysis on running process on the device/handset
+  * Start/Stop avds
+  * Create new AVDs.
+* Android Emulator View (currently not functioning).
+* Android APK Signing management view.
+* MOTODev menu which includes access to the String Internationalization Editor.
+
+TODO: 
+* Add ADT  SDK Manager and AVD Manager to the toolbar for the proteus perspective
+* Remove old outdated Motorola menu options.
+* Add Android Refactorings menu to proteus perspective
+* Move Motodev menu options elsewhere into existing menus.
+* Fix bugs in Android Emulator View and Device view.
 
 The MotoDev Database perspective includes the following additional features:
 
