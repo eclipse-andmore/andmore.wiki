@@ -1,4 +1,4 @@
-Proteus is a Eclipse (Kepler) based IDE for Android Development.  It leverages the Eclipse Android Development Tools (currently 23.0.x), and the former MotoDev Studio plugins.  It includes the following additional features:
+Proteus is a Eclipse (Luna) based IDE for Android Development.  It leverages the Eclipse Android Development Tools (currently 23.0.x), and the former MotoDev Studio plugins.  It includes the following additional features:
 
 * Maven M2E
 * Android for Maven connector
@@ -28,7 +28,6 @@ TODO:
 * Add ADT  SDK Manager and AVD Manager to the toolbar for the proteus perspective
 * Remove old outdated Motorola menu options.
 * Add Android Refactorings menu to proteus perspective
-* Move Motodev menu options elsewhere into existing menus.
 * Fix bugs in Android Emulator View and Device view.
 
 The MotoDev Database perspective includes the following additional features:
