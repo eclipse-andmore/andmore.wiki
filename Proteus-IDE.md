@@ -46,6 +46,13 @@ ADT 23 (23.0.3):
 
 https://kingargyle.github.io/p2/motodev-android/adt23
 
+* Includes ADT 23.0.3 plugins
+* Includes Source and SDK Feature for all plugins including ADT 23.
+* Fixed missing JDT Debug dependency.
+
+Going forward there will only be a P2 update site distributed.  If you want the full package IDE, check the source out and build it from the command line.
+
+
 ADT 20 or older:
 
 https://kingargyle.github.io/p2/motodev-android/
