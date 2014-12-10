@@ -1,4 +1,4 @@
-Proteus is a Eclipse (Luna) based IDE for Android Development.  It leverages the Eclipse Android Development Tools (currently 23.0.x), and the former MotoDev Studio plugins.  It includes the following additional features:
+Andmore is a Eclipse (Luna) based IDE for Android Development.  It leverages the Eclipse Android Development Tools (currently 23.0.x), and the former MotoDev Studio plugins.  It includes the following additional features:
 
 * Maven M2E
 * Android for Maven connector
@@ -9,7 +9,7 @@ Proteus is a Eclipse (Luna) based IDE for Android Development.  It leverages the
 * Eclipse Theme Plugin
 * Gradle Tooling Plugin 
  
-The Proteus perspective contains the following:
+The Andmore perspective contains the following:
 * Android Code Snippets for common patterns
 * Device File Explorer for any ADB connected device.
    * Navigate around the devices file system.
