@@ -5,7 +5,7 @@ This tracks the third party dependencies and whether they exist in in orbit or n
 ## org.eclipse.andmore
 
 libs
-* ant-glob.jar - ant globs task def - need to add to orbit.
+* ant-glob.jar - ant globs task def - need to add to orbit - https://cells-source.cs.columbia.edu/plugins/gitiles/platform/external/ant-glob/+/master
 * propertysheet.jar - from Eclipse Windows Builder
 * asm v4.0 - objectweb asm is in eclipse orbit - reuse
 * asm-tree v4.0 - not in eclipse orbit. - http://websvn.ow2.org/listing.php?repname=asm&path=%2Ftrunk%2Fasm%2Fsrc%2Forg%2Fobjectweb%2Fasm%2Ftree%2F
