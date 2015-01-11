@@ -1,0 +1,47 @@
+This tracks the third party dependencies and whether they exist in in orbit or not.
+
+# Andmore Core
+
+## org.eclipse.andmore.base
+
+libs
+* common.jar - AOSP - found in tools/lib - need source repo for this
+* commons-codec 1.4 - can be found in eclipse orbit - reuse
+* commons-compress 1.0 - version 1.3 - 1.6 are in eclipse orbit - reuse
+* commons-logging 1.1.1 - version 1.1.1 is in eclipse orbit - reuse
+* guava-15.0 - version 12 is in orbit, may need to update orbit library to 15.
+* httpclient v4.1.1 - orbit has 4.1.0, 4.1.2, and 4.1.3 - try to reuse 4.1.3 from orbit.
+* httpmime-4.1.1 - not in eclipse orbit - would need to submit.
+* kxml2 v2.3.0 - not in eclipse orbit.
+
+All of the following are from the AOSP project and part of the platform:
+layoutlib-api.jar
+sdklib.jar
+dvlib.jar
+sdk-common.jar
+
+## org.eclipse.andmore.ddms
+
+libs
+* ddmlib.jar - aosp
+* ddmulib.jar - aosp
+* jcommon 1.0.12 - not in eclipse orbit
+* jfreechart 1.0.9 - not in eclipse orbit
+* jfreechart-swt 1.0.9 - not in eclipse orbit
+* uiautomatorviewer.jar - aosp
+
+## org.eclipse.andmore.gldebugger
+
+libs
+* host-libprotobuf-java 2.3.0 - https://github.com/android/platform_external_protobuf/tree/master/prebuilts
+* liblzf 1.0 - https://android.googlesource.com/platform/external/liblzf/+/master
+
+## org.eclipse.andmore.hierarchyviewer
+
+libs
+* hierarchyviewer2lib - https://android.googlesource.com/platform/tools/swt/+/master/hierarchyviewer2/hierarchyviewer2lib/
+
+
+
+
+# Andmore Android
