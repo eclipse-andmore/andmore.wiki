@@ -42,8 +42,8 @@ libs
 libs
 * ddmlib.jar - aosp
 * ddmulib.jar - aosp
-* jcommon 1.0.12 - not in eclipse orbit
-* jfreechart 1.0.9 - not in eclipse orbit
+* jcommon 1.0.12 - not in eclipse orbit - http://sourceforge.net/p/jcommon/code/HEAD/tree/trunk/
+* jfreechart 1.0.9 - not in eclipse orbit - http://sourceforge.net/p/jfreechart/code/HEAD/tree/trunk/
 * jfreechart-swt 1.0.9 - not in eclipse orbit
 * uiautomatorviewer.jar - aosp
 
