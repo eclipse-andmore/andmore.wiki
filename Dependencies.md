@@ -2,8 +2,24 @@ This tracks the third party dependencies and whether they exist in in orbit or n
 
 # Andmore Core
 
-## org.eclipse.andmore.base
+## org.eclipse.andmore
 
+libs
+* ant-glob.jar - ant globs task def - need to add to orbit.
+* propertysheet.jar - from Eclipse Windows Builder
+* asm v4.0 - objectweb asm is in eclipse orbit - reuse
+* asm-tree v4.0 - not in eclipse orbit.
+* asm-analysis v4.0 - not in eclipse orbit
+* lombok.jar  - not in orbit - http://projectlombok.org/
+* lint-checks - AOSP - https://android.googlesource.com/platform/tools/base/+/master/lint/libs/lint-checks/
+* lint-api - AOSP - https://android.googlesource.com/platform/tools/base/+/master/lint/libs/lint-api/ 
+* asset-studio - AOSP - https://android.googlesource.com/platform/tools/base/+/master/asset-studio/
+* rule-api - AOSP - https://android.googlesource.com/platform/tools/base/+/master/rule-api/
+* freemarker 2.3.0 - https://github.com/freemarker/freemarker/releases/tag/v2.3.20
+* ninepatch - AOSP - https://android.googlesource.com/platform/tools/base/+/master/ninepatch/
+* sdkuilib - AOSP - https://android.googlesource.com/platform/tools/swt/+/master/sdkmanager/sdkuilib/
+
+## org.eclipse.andmore.base
 libs
 * common.jar - AOSP - found in tools/lib - need source repo for this
 * commons-codec 1.4 - can be found in eclipse orbit - reuse
@@ -15,10 +31,10 @@ libs
 * kxml2 v2.3.0 - not in eclipse orbit.
 
 All of the following are from the AOSP project and part of the platform:
-layoutlib-api.jar
-sdklib.jar
-dvlib.jar
-sdk-common.jar
+* layoutlib-api.jar
+* sdklib.jar - https://android.googlesource.com/platform/tools/base/+/master/sdklib/
+* dvlib.jar
+* sdk-common.jar - https://android.googlesource.com/platform/tools/base/+/master/sdk-common/
 
 ## org.eclipse.andmore.ddms
 
