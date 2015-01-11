@@ -29,11 +29,9 @@ libs
 * httpclient v4.1.1 - orbit has 4.1.0, 4.1.2, and 4.1.3 - try to reuse 4.1.3 from orbit.
 * httpmime-4.1.1 - not in eclipse orbit - would need to submit.
 * kxml2 v2.3.0 - not in eclipse orbit.
-
-All of the following are from the AOSP project and part of the platform:
 * layoutlib-api.jar - https://android.googlesource.com/platform/tools/base/+/master/layoutlib-api/
 * sdklib.jar - https://android.googlesource.com/platform/tools/base/+/master/sdklib/
-* dvlib.jar
+* dvlib.jar - https://android.googlesource.com/platform/tools/base/+/master/device_validator/dvlib/
 * sdk-common.jar - https://android.googlesource.com/platform/tools/base/+/master/sdk-common/
 
 ## org.eclipse.andmore.ddms
