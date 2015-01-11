@@ -25,7 +25,7 @@ libs
 * commons-codec 1.4 - can be found in eclipse orbit - reuse
 * commons-compress 1.0 - version 1.3 - 1.6 are in eclipse orbit - reuse
 * commons-logging 1.1.1 - version 1.1.1 is in eclipse orbit - reuse
-* guava-15.0 - version 12 is in orbit, may need to update orbit library to 15.
+* guava-15.0 - version 12 is in orbit, may need to update orbit library to 15. - https://code.google.com/p/guava-libraries/source/browse/?name=v15.0#git%2Fguava
 * httpclient v4.1.1 - orbit has 4.1.0, 4.1.2, and 4.1.3 - try to reuse 4.1.3 from orbit.
 * httpmime-4.1.1 - not in eclipse orbit - would need to submit.
 * kxml2 v2.3.0 - not in eclipse orbit.
