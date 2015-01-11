@@ -31,7 +31,7 @@ libs
 * kxml2 v2.3.0 - not in eclipse orbit.
 
 All of the following are from the AOSP project and part of the platform:
-* layoutlib-api.jar
+* layoutlib-api.jar - https://android.googlesource.com/platform/tools/base/+/master/layoutlib-api/
 * sdklib.jar - https://android.googlesource.com/platform/tools/base/+/master/sdklib/
 * dvlib.jar
 * sdk-common.jar - https://android.googlesource.com/platform/tools/base/+/master/sdk-common/
