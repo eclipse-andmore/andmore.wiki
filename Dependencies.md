@@ -13,7 +13,7 @@ libs
 
 All asm items maybe included in the org.objectweb.asm  orbit bundle.
  
-* lombok.jar  - not in orbit - http://projectlombok.org/
+* lombok.jar  - not in orbit - https://github.com/rzwitserloot/lombok
 * lint-checks - AOSP - https://android.googlesource.com/platform/tools/base/+/master/lint/libs/lint-checks/
 * lint-api - AOSP - https://android.googlesource.com/platform/tools/base/+/master/lint/libs/lint-api/ 
 * asset-studio - AOSP - https://android.googlesource.com/platform/tools/base/+/master/asset-studio/
