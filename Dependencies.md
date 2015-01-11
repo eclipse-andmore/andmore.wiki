@@ -31,7 +31,7 @@ libs
 * guava-15.0 - version 12 is in orbit, may need to update orbit library to 15. - https://code.google.com/p/guava-libraries/source/browse/?name=v15.0#git%2Fguava
 * httpclient v4.1.1 - orbit has 4.1.0, 4.1.2, and 4.1.3 - try to reuse 4.1.3 from orbit.
 * httpmime-4.1.1 - not in eclipse orbit - would need to submit.
-* kxml2 v2.3.0 - not in eclipse orbit.
+* kxml2 v2.3.0 - not in eclipse orbit - http://kxml.cvs.sourceforge.net/viewvc/kxml/kxml2/
 * layoutlib-api.jar - https://android.googlesource.com/platform/tools/base/+/master/layoutlib-api/
 * sdklib.jar - https://android.googlesource.com/platform/tools/base/+/master/sdklib/
 * dvlib.jar - https://android.googlesource.com/platform/tools/base/+/master/device_validator/dvlib/
