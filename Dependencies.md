@@ -8,8 +8,11 @@ libs
 * ant-glob.jar - ant globs task def - need to add to orbit.
 * propertysheet.jar - from Eclipse Windows Builder
 * asm v4.0 - objectweb asm is in eclipse orbit - reuse
-* asm-tree v4.0 - not in eclipse orbit.
-* asm-analysis v4.0 - not in eclipse orbit
+* asm-tree v4.0 - not in eclipse orbit. - http://websvn.ow2.org/listing.php?repname=asm&path=%2Ftrunk%2Fasm%2Fsrc%2Forg%2Fobjectweb%2Fasm%2Ftree%2F
+* asm-analysis v4.0 - http://websvn.ow2.org/listing.php?repname=asm&path=%2Ftrunk%2Fasm%2Fsrc%2Forg%2Fobjectweb%2Fasm%2Ftree%2Fanalysis%2F
+
+All asm items maybe included in the org.objectweb.asm  orbit bundle.
+ 
 * lombok.jar  - not in orbit - http://projectlombok.org/
 * lint-checks - AOSP - https://android.googlesource.com/platform/tools/base/+/master/lint/libs/lint-checks/
 * lint-api - AOSP - https://android.googlesource.com/platform/tools/base/+/master/lint/libs/lint-api/ 
