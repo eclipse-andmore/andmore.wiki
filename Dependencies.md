@@ -62,3 +62,37 @@ libs
 
 
 # Andmore Android
+
+These are dependencies from the format motodev plugins.
+
+## org.eclipse.andmore.android.certmanager
+libs
+* bcpkix-jdk15on-147 - v1.4.7 - 1.4.7 source not avalable look at using 1.5 - https://github.com/bcgit/bc-java
+* bcprov-jdk15on-147 - v1.4.7 - 1.4.7 source not available look at using 1.5 - https://github.com/bcgit/bc-java
+
+## org.eclipse.andmore.android.common
+* jakarta-oro v2.0.8 - look at removing this as this provided a regular expression library similar to perl.  Retired project at Apache. http://attic.apache.org/projects/jakarta-oro.html
+* common-net 1.4.1 - use from orbit - submit piggy back cq.
+
+## org.eclipse.andmore.android.emulator
+* jakarta-oro v2.0.8 - use from orbit - submit piggy back cq.
+* common-net 1.4.1 - use from orbit - submit piggy back cq.
+
+## org.eclipse.andmore.android.logging
+libs
+* log4j-1.2.14 - submit cq to reuse 1.2.15 from orbit.
+
+## org.eclipse.andmore.android.translation
+* jakarta-oro v2.0.8 - use from orbit - submit piggy back cq.
+* common-net 1.4.1 - use from orbit - submit piggy back cq.
+
+## org.eclipse.andmore.android.video
+Do we still need these dependencies?  The data formats have changed and these are fairly heavy weight libraries.
+* google-collect-1.0.jar
+* jsr305.jar
+* gdata-client-1.0.jar
+* gdata-core 1.0
+* gdata-media 1.0
+* gdata-youtube 2.0
+* gdata-youtube-meta 2.0.jar
+* mail
