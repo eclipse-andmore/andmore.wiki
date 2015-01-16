@@ -15,7 +15,7 @@ All asm items maybe included in the org.objectweb.asm  orbit bundle.
  
 * lombok.jar  - not in orbit - https://github.com/rzwitserloot/lombok
 * lint-checks - AOSP - https://android.googlesource.com/platform/tools/base/+/master/lint/libs/lint-checks/ - CQ 9151
-* lint-api - AOSP - https://android.googlesource.com/platform/tools/base/+/master/lint/libs/lint-api/ 
+* lint-api - AOSP - https://android.googlesource.com/platform/tools/base/+/master/lint/libs/lint-api/ - CQ 9152 
 * asset-studio - AOSP - https://android.googlesource.com/platform/tools/base/+/master/asset-studio/
 * rule-api - AOSP - https://android.googlesource.com/platform/tools/base/+/master/rule-api/
 * freemarker 2.3.0 - https://github.com/freemarker/freemarker/releases/tag/v2.3.20
