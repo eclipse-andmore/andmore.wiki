@@ -20,7 +20,7 @@ All asm items maybe included in the org.objectweb.asm  orbit bundle.
 * rule-api - AOSP - https://android.googlesource.com/platform/tools/base/+/master/rule-api/ - CQ 9156
 * freemarker 2.3.0 - https://github.com/freemarker/freemarker/releases/tag/v2.3.20 - Try to piggy back off https://dev.eclipse.org/ipzilla/show_bug.cgi?id=6130 which uses 2.3.16
 * ninepatch - AOSP - https://android.googlesource.com/platform/tools/base/+/master/ninepatch/ - CQ 9157
-* sdkuilib - AOSP - https://android.googlesource.com/platform/tools/swt/+/master/sdkmanager/sdkuilib/
+* sdkuilib - AOSP - https://android.googlesource.com/platform/tools/swt/+/master/sdkmanager/sdkuilib/ - CQ 9158
 
 ## org.eclipse.andmore.base
 libs
