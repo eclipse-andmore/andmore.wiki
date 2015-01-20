@@ -13,7 +13,7 @@ libs
 
 All asm items maybe included in the org.objectweb.asm  orbit bundle.
  
-* lombok.jar  - not in orbit - https://github.com/rzwitserloot/lombok
+* lombok.jar  - not in orbit - https://github.com/rzwitserloot/lombok - CQ 9166
 * lint-checks - AOSP - https://android.googlesource.com/platform/tools/base/+/master/lint/libs/lint-checks/ - CQ 9151
 * lint-api - AOSP - https://android.googlesource.com/platform/tools/base/+/master/lint/libs/lint-api/ - CQ 9152 
 * asset-studio - AOSP - https://android.googlesource.com/platform/tools/base/+/master/asset-studio/ - CQ 9155
@@ -71,20 +71,20 @@ libs
 * bcprov-jdk15on-147 - v1.4.7 - 1.4.7 source not available look at using 1.5 - https://github.com/bcgit/bc-java
 
 ## org.eclipse.andmore.android.common
-* jakarta-oro v2.0.8 - look at removing this as this provided a regular expression library similar to perl.  Retired project at Apache. http://attic.apache.org/projects/jakarta-oro.html
-* common-net 1.4.1 - use from orbit - submit piggy back cq.
+* jakarta-oro v2.0.8 - use from orbit - CQ 9163 - **approved**.
+* common-net 1.4.1 - use from orbit - CQ 9162 - **approved**.
 
 ## org.eclipse.andmore.android.emulator
-* jakarta-oro v2.0.8 - use from orbit - submit piggy back cq.
-* common-net 1.4.1 - use from orbit - submit piggy back cq.
+* jakarta-oro v2.0.8 - use from orbit - CQ 9163 - **approved**.
+* common-net 1.4.1 - use from orbit - CQ 9162 - **approved**.
 
 ## org.eclipse.andmore.android.logging
 libs
 * log4j-1.2.14 - submit cq to reuse 1.2.15 from orbit.
 
 ## org.eclipse.andmore.android.translation
-* jakarta-oro v2.0.8 - use from orbit - submit piggy back cq.
-* common-net 1.4.1 - use from orbit - submit piggy back cq.
+* jakarta-oro v2.0.8 - use from orbit - CQ 9163 - **approved**.
+* common-net 1.4.1 - use from orbit - CQ 9162 - **approved**.
 
 ## org.eclipse.andmore.android.video
 Do we still need these dependencies?  The data formats have changed and these are fairly heavy weight libraries.
