@@ -24,7 +24,7 @@ All asm items maybe included in the org.objectweb.asm  orbit bundle.
 
 ## org.eclipse.andmore.base
 libs
-* common.jar - AOSP - found in tools/lib - https://android.googlesource.com/platform/tools/base/+/master/common/
+* common.jar - AOSP - found in tools/lib - https://android.googlesource.com/platform/tools/base/+/master/common/ - CQ 9176
 * commons-codec 1.4 - can be found in eclipse orbit - reuse
 * commons-compress 1.0 - version 1.3 - 1.6 are in eclipse orbit - reuse
 * commons-logging 1.1.1 - version 1.1.1 is in eclipse orbit - reuse
