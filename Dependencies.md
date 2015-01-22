@@ -25,17 +25,20 @@ All asm items maybe included in the org.objectweb.asm  orbit bundle.
 ## org.eclipse.andmore.base
 libs
 * common.jar - AOSP - found in tools/lib - https://android.googlesource.com/platform/tools/base/+/master/common/ - CQ 9176
-* commons-codec 1.4 - can be found in eclipse orbit - reuse
-* commons-compress 1.0 - version 1.3 - 1.6 are in eclipse orbit - reuse
-* commons-logging 1.1.1 - version 1.1.1 is in eclipse orbit - reuse
-* guava-15.0 - version 12 is in orbit, may need to update orbit library to 15. - https://code.google.com/p/guava-libraries/source/browse/?name=v15.0#git%2Fguava
-* httpclient v4.1.1 - orbit has 4.1.0, 4.1.2, and 4.1.3 - try to reuse 4.1.3 from orbit.
-* httpmime-4.1.1 - not in eclipse orbit - would need to submit.
-* kxml2 v2.3.0 - not in eclipse orbit - http://kxml.cvs.sourceforge.net/viewvc/kxml/kxml2/
-* layoutlib-api.jar - https://android.googlesource.com/platform/tools/base/+/master/layoutlib-api/
-* sdklib.jar - https://android.googlesource.com/platform/tools/base/+/master/sdklib/
-* dvlib.jar - https://android.googlesource.com/platform/tools/base/+/master/device_validator/dvlib/
-* sdk-common.jar - https://android.googlesource.com/platform/tools/base/+/master/sdk-common/
+* commons-codec 1.4 - can be found in eclipse orbit - CQ 9183
+* commons-compress 1.0 - version 1.3 - 1.6 are in eclipse orbit - reuse 1.6 - CQ 9184
+* commons-logging 1.1.1 - version 1.1.1 is in eclipse orbit - CQ 9185
+
+* guava-15.0 - version 12 is in orbit, may need to update orbit library to 15. - https://code.google.com/p/guava-libraries/source/browse/?name=v15.0#git%2Fguava - CQ 9187
+
+* httpclient v4.1.1 - orbit has 4.1.0, 4.1.2, and 4.1.3 - try to reuse 4.1.3 from orbit - CQ 9170.
+* httpmime-4.1.1 - not in eclipse orbit - would need to submit. - CQ 9188 - may replace v4.1.1 http client.
+
+* kxml2 v2.3.0 - not in eclipse orbit - http://kxml.cvs.sourceforge.net/viewvc/kxml/kxml2/ - CQ 9182
+* layoutlib-api.jar - https://android.googlesource.com/platform/tools/base/+/master/layoutlib-api/ - CQ 9177
+* sdklib.jar - https://android.googlesource.com/platform/tools/base/+/master/sdklib/ - CQ 9178
+* dvlib.jar - https://android.googlesource.com/platform/tools/base/+/master/device_validator/dvlib/ - CQ 9180
+* sdk-common.jar - https://android.googlesource.com/platform/tools/base/+/master/sdk-common/ - CQ 9179
 
 ## org.eclipse.andmore.ddms
 
