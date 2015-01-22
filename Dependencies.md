@@ -47,7 +47,7 @@ libs
 * ddmulib.jar - aosp
 * jcommon 1.0.12 - not in eclipse orbit - http://sourceforge.net/p/jcommon/code/HEAD/tree/trunk/ - jcommon 1.0.16 - approved - piggyback on 7581 - CQ 9188
 * jfreechart 1.0.9 - not in eclipse orbit - http://sourceforge.net/p/jfreechart/code/HEAD/tree/trunk/ - piggyback on cq 7582 - CQ 9189
-* jfreechart-swt 1.0.9 - not in eclipse orbit
+* jfreechart-swt 1.0.9 - not in eclipse orbit - CQ 9190
 * uiautomatorviewer.jar - aosp
 
 ## org.eclipse.andmore.gldebugger
