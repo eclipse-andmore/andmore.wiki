@@ -53,13 +53,13 @@ libs
 ## org.eclipse.andmore.gldebugger
 
 libs
-* host-libprotobuf-java 2.3.0 - https://github.com/android/platform_external_protobuf/tree/master/prebuilts
-* liblzf 1.0 - https://android.googlesource.com/platform/external/liblzf/+/master
+* host-libprotobuf-java 2.3.0 - https://github.com/android/platform_external_protobuf/tree/master/prebuilts - CQ 9198
+* liblzf 1.0 - https://android.googlesource.com/platform/external/liblzf/+/master - CQ 9199
 
 ## org.eclipse.andmore.hierarchyviewer
 
 libs
-* hierarchyviewer2lib - https://android.googlesource.com/platform/tools/swt/+/master/hierarchyviewer2/hierarchyviewer2lib/
+* hierarchyviewer2lib - https://android.googlesource.com/platform/tools/swt/+/master/hierarchyviewer2/hierarchyviewer2lib/ - CQ 9200
 
 
 
