@@ -44,10 +44,10 @@ libs
 
 libs
 * ddmlib.jar - aosp - CQ 9192
-* ddmulib.jar - aosp - CQ 9191
+* ddmulib.jar - aosp - CQ 9191 - Due to failure of CQ 9189 and 9190 this probably won't pass.
 * jcommon 1.0.12 - not in eclipse orbit - http://sourceforge.net/p/jcommon/code/HEAD/tree/trunk/ - jcommon 1.0.16 - approved - piggyback on 7581 - CQ 9188
-* jfreechart 1.0.9 - not in eclipse orbit - http://sourceforge.net/p/jfreechart/code/HEAD/tree/trunk/ - piggyback on cq 7582 - CQ 9189
-* jfreechart-swt 1.0.9 - not in eclipse orbit - CQ 9190
+* jfreechart 1.0.9 - not in eclipse orbit - http://sourceforge.net/p/jfreechart/code/HEAD/tree/trunk/ - piggyback on cq 7582 - CQ 9189 ** Not Approved **
+* jfreechart-swt 1.0.9 - not in eclipse orbit - CQ 9190 ** Not Approved **
 * uiautomatorviewer.jar - aosp  - CQ 9193
 
 ## org.eclipse.andmore.gldebugger
