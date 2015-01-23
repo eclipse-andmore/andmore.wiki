@@ -83,13 +83,13 @@ libs
 
 ## org.eclipse.andmore.android.logging
 libs
-* log4j-1.2.14 - submit cq to reuse 1.2.15 from orbit.
+* log4j-1.2.14 - submit cq to reuse 1.2.15 from orbit. - CQ 9202
 
 ## org.eclipse.andmore.android.translation
 * jakarta-oro v2.0.8 - use from orbit - CQ 9163 - **approved**.
 * common-net 1.4.1 - use from orbit - CQ 9162 - **approved**.
 
-## org.eclipse.andmore.android.video
+## org.eclipse.andmore.android.video  - DEPRECATED - REMOVE
 Do we still need these dependencies?  The data formats have changed and these are fairly heavy weight libraries.
 * google-collect-1.0.jar
 * jsr305.jar
