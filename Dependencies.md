@@ -7,9 +7,9 @@ This tracks the third party dependencies and whether they exist in in orbit or n
 libs
 * ant-glob.jar - ant globs task def - need to add to orbit - https://android.googlesource.com/platform/external/ant-glob/ - CQ 9148.
 * propertysheet.jar - from Eclipse Windows Builder - Lovely AOSP modified windows builder and didn't contribute back the changes so we have a fork.  CQ 9150.
-* asm v4.0 - objectweb asm is in eclipse orbit - reuse
-* asm-tree v4.0 - not in eclipse orbit. - http://websvn.ow2.org/listing.php?repname=asm&path=%2Ftrunk%2Fasm%2Fsrc%2Forg%2Fobjectweb%2Fasm%2Ftree%2F
-* asm-analysis v4.0 - http://websvn.ow2.org/listing.php?repname=asm&path=%2Ftrunk%2Fasm%2Fsrc%2Forg%2Fobjectweb%2Fasm%2Ftree%2Fanalysis%2F
+* asm v4.0 - objectweb asm is in eclipse orbit - reuse  - CQ 9203
+* asm-tree v4.0 - not in eclipse orbit. - http://websvn.ow2.org/listing.php?repname=asm&path=%2Ftrunk%2Fasm%2Fsrc%2Forg%2Fobjectweb%2Fasm%2Ftree%2F  - CQ 9203
+* asm-analysis v4.0 - http://websvn.ow2.org/listing.php? repname=asm&path=%2Ftrunk%2Fasm%2Fsrc%2Forg%2Fobjectweb%2Fasm%2Ftree%2Fanalysis%2F - CQ 9203
 
 All asm items maybe included in the org.objectweb.asm  orbit bundle.
  
