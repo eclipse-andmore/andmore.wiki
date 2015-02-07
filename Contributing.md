@@ -1,3 +1,42 @@
+# Commit Message Format
+
+The Eclipse Foundation requires that git commit messages follow particular format.  An example is as follows:
+
+    [410937] Auto share multiple projects in single job
+    
+    When multiple projects are imported together, perform all the necessary
+    auto shares in a single job rather than spawning a separate job for each
+    project.
+    
+    Bug: https://bugs.eclipse.org/bugs/show_bug.cgi?id=410937
+    Also-by: Some Otherperson <otherperson@someplace.net>
+    Signed-off-by: Joe Somebody <somebody@someplace.net>
+
+Andmore contains a template that should be enabled on your forks to provide the template.   This is located in the templates directory.
+
+To configure git to use this template for all commit messages do the following:
+
+    git config commit.template ./template/commit.template
+
+This will provide the following information for you to fill out:
+
+    [bugnumber] Summary Description
+    
+    Detail Description here about the commit.
+    
+    Bug: https://bugs.eclipse.org/bugs/show_bug.cgi?id=bugnumber
+    Signed-off-by: Joe Somebody <somebody@someplace.net>
+
+All commits need to reference an existing Bugzilla number.  Any pull request that does not reference a bugzilla number won't be merged until a bugzilla is filed.  You can file new bugs and feature requests at
+https://bugs.eclipse.org/bugs/enter_bug.cgi?product=andmore
+
+Please make sure that your CLA is signed in eclipse, and that your commits are authored by the same email address as you referenced in your CLA.
+
+You can change your default user.email address for the git repository:
+
+     git config user.email youremail@someplace.com
+
+
 # Building
 
 Andmore uses Tycho and Maven for the build system.   You need at least Maven 3.0.5 installed.  In the future we may use the maven wrapper which behaves like the gradle wrapper and downloads the necessary maven repository for you.
