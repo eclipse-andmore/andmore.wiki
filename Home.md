@@ -1,4 +1,5 @@
-Welcome to the Andmore wiki!
+The main Web Home Page for the Andmore project can be located:
 
-More stuff coming soon!
+https://projects.eclipse.org/projects/tools.andmore
 
+This Wiki is primarily for development items and potential contributors.   If you are looking at contributing to the project please read the README.md file, it has all the information you need to get started.
