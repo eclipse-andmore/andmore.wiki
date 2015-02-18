@@ -13,9 +13,9 @@ You will need the following API's and Samples installed:
 
 Most tests will use API 16, you also need the build tools, and the platform tools.
 
-If you are trying to run the tests on a CI server, you may need to set the ADBHOSTS environment variable to point to the local host.
+If you are trying to run the tests on a CI server, you may need to set the ADBHOST environment variable to point to the local host.
 
-     export ADBHOSTS=127.0.0.1
+     export ADBHOST=127.0.0.1
 
 The the tests use the complete installation, so ADB needs to be able to be connected too.  If you are behind a proxy or a firewall, DDMS may not be able to connect to ADB causing a dialog to appear and block the tests from running.
 
