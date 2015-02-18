@@ -21,6 +21,10 @@ The the tests use the complete installation, so ADB needs to be able to be conne
 
 Speaking of which, their is a small program that runs as part of the tests and it tries to catch any dialogs that pop up and dismiss them to keep the UI tests from hanging.  It does a pretty good job, but it may miss some.
 
+For those running on a Linux/Mac the following can be used to help automate the process of downloading and installing the necessary pieces of the SDK you need.
+
+https://gist.github.com/kingargyle/4fbd94837a0efbdb9632
+
 ## Running from Eclipse
 
 In general you can launch the tests under the org.eclipse.andmore.integration.tests plugin's src folder as regular Eclipse Plugin Tests.  If you haven't already you may need to setup the ADT_TEST_SDK_PATH as documented above.
