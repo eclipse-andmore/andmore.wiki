@@ -21,8 +21,22 @@ The the tests use the complete installation, so ADB needs to be able to be conne
 
 Speaking of which, their is a small program that runs as part of the tests and it tries to catch any dialogs that pop up and dismiss them to keep the UI tests from hanging.  It does a pretty good job, but it may miss some.
 
-h2. Running from Eclipse
+## Running from Eclipse
 
 In general you can launch the tests under the org.eclipse.andmore.integration.tests plugin's src folder as regular Eclipse Plugin Tests.  If you haven't already you may need to setup the ADT_TEST_SDK_PATH as documented above.
 
 The code that resides under the unittests folder, can be run as either Junit Tests or Eclipse Plugin Tests.
+
+## Running from the Maven Build
+
+Just run
+
+     mvn clean install
+
+The tests will be run as normal.  Again make sure you have the ADT_TEST_SDK_PATH environment variable setup.
+
+## Code Coverage
+
+Code coverage is done use the Jacoco plugin.  A report is generated as part of the maven build and resides in:
+
+    org.eclipse.andmore.integration.tests/target/jacoco
