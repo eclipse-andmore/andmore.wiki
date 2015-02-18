@@ -1,3 +1,6 @@
+**This is deprecated. There will be an Eclipse EPP package for Andmore that contains everything you need.**
+
+
 Andmore is a Eclipse (Luna) based IDE for Android Development.  It leverages the Eclipse Android Development Tools (currently 23.0.x), and the former MotoDev Studio plugins.  It includes the following additional features:
 
 * Maven M2E
