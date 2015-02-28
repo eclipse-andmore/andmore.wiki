@@ -44,3 +44,10 @@ The tests will be run as normal.  Again make sure you have the ADT_TEST_SDK_PATH
 Code coverage is done use the Jacoco plugin.  A report is generated as part of the maven build and resides in:
 
     org.eclipse.andmore.integration.tests/target/jacoco
+
+## Skipping Tests
+
+If you want to run a build without running the tests, you can enable the *skipTests* profile.
+
+     mvn clean install -PskipTests
+
