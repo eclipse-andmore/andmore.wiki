@@ -1,5 +1,17 @@
 # How do I import/convert an existing ADT project to work with Andmore.
 
+There are two ways, first is using an existing workspace with existing ADT projects.  The second is using a new workspace and importing the projects using the Import Existing Android code wizard.
+
+If you have an existing eclipse workspace with ADT projects already.   It is not recommended to have Andmore and ADT installed into the same instance of eclipse, but you can open the same workspace with Andmore and then convert the projects so they are usable by Andmore.
+
+1. Open the workspace with your existing projects.
+2. Select the ADT related projects, and then bring up the context menu.
+3. Select Configure->Convert to Andmore Project
+
+This will update the projects so they use the correct Nature Ids, builders, and classpath container entries.
+
+The second method is to start with a clean workspace, and use the Import Existing Android code wizard.
+
 To import and existing ADT project using Andmore please try the following:
 
 1. File->Import->Android->Existing Android Code into Workspace
