@@ -23,6 +23,7 @@ Procedure:
 1. Create a new release in the GitHub repository from the release tag.
 1. Update the http://download.eclipse.org/andmore/latest composite update site with the new Andmore milestone.  This update site it registered in the [Eclipse Marketplace](https://marketplace.eclipse.org/content/andmore).
 1. Update the Simultaneous Release with the new Andmore milestone.
+1. Create new target milestone for the next milestone in Bugzilla.  Move all unresolved bugs from to the next milestone.
 
 # Releases
 
