@@ -12,11 +12,17 @@ The develop branch houses the main development code line, master contains stable
 
 # Milestone Releases
 
-There is a job on the Andmore Hudson Instance that can be used to release or re-release milestones.
+Procedure:
 
-https://hudson.eclipse.org/andmore/job/Andmore-Release/
-
-This currently puts everything under the milestone directory by the release version parameter you enter.  The job is a parameterized build.  It takes the name of the release branch to deploy.  It will not run tests, and skips running find bugs reports as well.   It will copy the output to the andmore/milestone/$RELEASE_VERSION  directory, were $RELEASE_VERSION is the name of the release branch that was entered.
+1. Start a new release branch (e.g. release/0.5-M4) using the GitFlow > Start Release action.
+1. Publish the new release branch to the GitHub repository using the GitFlow > Publish Release action.
+1. Trigger the [Andmore-Release](https://hudson.eclipse.org/andmore/job/Andmore-Release/) build job.  The job is a parameterized build.  It takes the name of the release branch to deploy.  It will not run tests, and skips running find bugs reports as well.  It will copy the output to the andmore/milestone/$RELEASE_VERSION  directory, were $RELEASE_VERSION is the name of the release branch that was entered.
+1. Update the CHANGES.md file in the release branch.
+1. Finish the release branch using the GitFlow > Finish Release action.  It will create a new tag (e.g. 0.5-M4) and it will merge the release branch into the master and develop branches.  All changes will be done only in the local repository.
+1. Push the release tag and the master and develop branches to the GitHub repository.
+1. Create a new release in the GitHub repository from the release tag.
+1. Update the http://download.eclipse.org/andmore/latest composite update site with the new Andmore milestone.  This update site it registered in the [Eclipse Marketplace](https://marketplace.eclipse.org/content/andmore).
+1. Update the Simultaneous Release with the new Andmore milestone.
 
 # Releases
 
