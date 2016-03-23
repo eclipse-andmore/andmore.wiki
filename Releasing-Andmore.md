@@ -21,7 +21,7 @@ Procedure:
 1. Finish the release branch using the GitFlow > Finish Release action.  It will create a new tag (e.g. 0.5-M4) and it will merge the release branch into the master and develop branches.  All changes will be done only in the local repository.
 1. Push the release tag and the master and develop branches to the GitHub repository.
 1. Create a new release in the GitHub repository from the release tag.
-1. Update the http://download.eclipse.org/andmore/latest composite update site with the new Andmore milestone.  This update site it registered in the [Eclipse Marketplace](https://marketplace.eclipse.org/content/andmore).
+1. Update the http://download.eclipse.org/andmore/latest composite update site with the new Andmore milestone.  This update site is registered in the [Eclipse Marketplace](https://marketplace.eclipse.org/content/andmore).
 1. Update the Simultaneous Release with the new Andmore milestone.
 1. Create new target milestone for the next milestone in Bugzilla.  Move all unresolved bugs from to the next milestone.
 
